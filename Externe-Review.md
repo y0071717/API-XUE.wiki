@@ -16,7 +16,7 @@ smartcar.ino
 
 ## Untersuchte Funktionalität
 
-Der Smartcar wird durch hinter zwei Räder nach links oder rechts gedreht.
+Der Smartcar wird von den Hinterräder nach links oder rechts gedreht.
 
 ## Reviewergebnisse
 
