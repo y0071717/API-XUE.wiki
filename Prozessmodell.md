@@ -15,4 +15,3 @@ Die LED richtig benutzen.
 Ergebnisse:
 
 Die LED leuchten richtig zufällig.
-Review:
