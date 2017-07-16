@@ -16,8 +16,10 @@ smartcar.ino
 
 ## Untersuchte Funktionalität
 
-Die hinter zwei Räder sind unabhängige Bewegung.
+Der Smartcar wird durch hinter zwei Räder nach links oder rechts gedreht.
 
 ## Reviewergebnisse
+
+Die Codierungsstandards sind eindeutig
 
 Die untersuchte Funktionalität läuft erfolgriech.
